@@ -61,3 +61,7 @@ No exercises in this lab.
 ## Lab 12 – Non-linear Models
 
 - [east_creek.csv](labs/data/east_creek.csv)
+
+## Stats Assessment 1
+
+- [eucalyptus_growth.csv](labs/data/eucalyptus_growth.csv)
